@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>新增会员</title>
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-4">
+    <h3>新增会员</h3>
+    <form th:action="@{/member/save}" method="post">
+        <div class="mb-3">
+            <label>会员编号</label>
+            <input type="text" name="memberNo" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>真实姓名</label>
+            <input type="text" name="realName" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>联系电话</label>
+            <input type="text" name="tel" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>身份证号</label>
+            <input type="text" name="identityId" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary">保存</button>
+        <a href="/member/list" class="btn btn-secondary">取消</a>
+    </form>
+</div>
+</body>
+</html>
